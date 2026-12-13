@@ -1,0 +1,85 @@
+GeoID,Name,Borough,year,owner,owner_flag,poverty,poverty_flag,leaks,leaks_flag,rodents,rodents_flag,roaches,roaches_flag,rental_problems,rental_problems_flag,ed5_17,ed5_17_flag,ed0_4,ed0_4_flag,visits5_17,visits5_17_flag,visits0_4,visits0_4_flag,renters
+101,Kingsbridge - Riverdale,Bronx,2014,35.1708,False,16.0695,False,17.7000,False,23.1000,False,25.0000,False,72.7000,False,216.0000,False,218.2000,False,258.0000,False,137.0000,False,64.8292
+102,Northeast Bronx,Bronx,2014,41.6886,False,15.3780,False,17.8000,False,19.0000,False,25.8000,False,67.5000,True,347.0000,False,545.4000,False,1140.0000,False,653.0000,False,58.3114
+103,Fordham - Bronx Pk,Bronx,2014,8.4198,False,32.9065,False,22.1000,False,29.7000,False,35.1000,False,78.9000,False,463.7000,False,735.5000,False,2147.0000,False,1561.0000,False,91.5802
+104,Pelham - Throgs Neck,Bronx,2014,28.7967,False,23.2063,False,18.5000,False,15.7000,False,29.4000,False,70.1000,True,311.6000,False,504.2000,False,1606.0000,False,1070.0000,False,71.2033
+105,Crotona - Tremont,Bronx,2014,5.9902,False,41.0432,False,28.5000,False,44.0000,False,44.9000,False,87.6000,False,443.1000,False,785.4000,False,1941.0000,False,1454.0000,False,94.0098
+106,High Bridge - Morrisania,Bronx,2014,6.6879,False,39.7363,False,32.0000,False,44.2000,False,43.3000,False,87.4000,False,483.9000,False,877.6000,False,2102.0000,False,1594.0000,False,93.3121
+107,Hunts Point - Mott Haven,Bronx,2014,7.4821,False,43.0487,False,25.5000,False,39.3000,False,40.2000,False,89.3000,False,503.7000,False,842.2000,False,1462.0000,False,1024.0000,False,92.5179
+201,Greenpoint,Brooklyn,2014,17.3386,False,26.4986,False,17.9000,False,16.3000,False,19.4000,False,67.5000,False,84.5000,False,107.9000,False,163.0000,False,111.0000,False,82.6614
+202,Downtown - Heights - Slope,Brooklyn,2014,31.9304,False,16.3806,False,23.6000,False,18.9000,False,18.8000,False,76.2000,False,146.4000,False,166.4000,False,401.0000,False,297.0000,False,68.0696
+203,Bedford Stuyvesant - Crown Heights,Brooklyn,2014,20.0440,False,27.1553,False,26.5000,False,35.8000,False,33.5000,False,84.1000,False,396.0000,False,506.8000,False,2057.0000,False,1225.0000,False,79.9560
+204,East New York,Brooklyn,2014,23.8297,False,33.3754,False,16.4000,False,34.5000,False,34.6000,False,78.5000,False,372.8000,False,489.8000,False,1362.0000,False,776.0000,False,76.1703
+205,Sunset Park,Brooklyn,2014,23.9079,False,31.1205,False,14.6000,False,18.5000,False,26.2000,False,70.3000,False,101.4000,False,97.5000,False,202.0000,False,113.0000,False,76.0921
+206,Borough Park,Brooklyn,2014,30.9468,False,26.9184,False,17.2000,False,16.8000,True,22.8000,False,62.9000,False,40.9000,False,60.0000,False,276.0000,False,211.0000,False,69.0532
+207,East Flatbush - Flatbush,Brooklyn,2014,26.7722,False,18.5979,False,25.5000,False,34.7000,False,38.4000,False,79.7000,False,251.1000,False,336.1000,False,1158.0000,False,711.0000,False,73.2278
+208,Canarsie - Flatlands,Brooklyn,2014,52.8099,False,13.2636,False,18.4000,False,29.3000,False,25.7000,False,80.7000,False,157.8000,False,253.3000,False,530.0000,False,322.0000,False,47.1901
+209,Bensonhurst - Bay Ridge,Brooklyn,2014,38.8332,False,16.0345,False,13.2000,False,6.6000,True,16.3000,False,60.5000,False,39.3000,False,61.9000,False,113.0000,False,88.0000,False,61.1668
+210,Coney Island - Sheepshead Bay,Brooklyn,2014,39.4040,False,20.4214,False,12.0000,False,12.2000,True,21.1000,False,68.0000,False,82.3000,False,103.8000,False,329.0000,False,198.0000,False,60.5960
+211,Williamsburg - Bushwick,Brooklyn,2014,14.4795,False,31.5083,False,19.2000,False,30.8000,False,31.6000,False,77.9000,False,364.8000,False,485.4000,False,1407.0000,False,844.0000,False,85.5205
+301,Washington Heights,Manhattan,2014,9.3757,False,25.4215,False,29.8000,False,30.6000,False,29.4000,False,76.5000,False,241.2000,False,363.9000,False,824.0000,False,571.0000,False,90.6243
+302,Central Harlem - Morningside Heights,Manhattan,2014,13.4808,False,29.7623,False,20.9000,False,20.3000,False,27.0000,False,75.5000,False,525.5000,False,644.2000,False,1248.0000,False,671.0000,False,86.5192
+303,East Harlem,Manhattan,2014,6.6175,False,32.8732,False,20.0000,False,18.1000,False,35.6000,False,74.5000,False,571.9000,False,720.3000,False,947.0000,False,544.0000,False,93.3825
+304,Upper West Side,Manhattan,2014,31.2962,False,11.6173,False,17.9000,False,10.5000,False,13.1000,False,56.0000,False,161.1000,False,162.5000,False,328.0000,False,206.0000,False,68.7038
+305,Upper East Side,Manhattan,2014,33.1827,False,7.2286,False,9.8000,False,6.3000,False,11.7000,False,44.3000,False,54.2000,False,52.9000,False,110.0000,False,65.0000,False,66.8173
+306,Chelsea - Clinton,Manhattan,2014,23.2393,False,12.0671,False,15.0000,False,10.7000,False,14.4000,False,54.4000,False,147.6000,False,118.9000,False,108.0000,False,63.0000,False,76.7607
+307,Gramercy Park - Murray Hill,Manhattan,2014,33.1746,False,9.5635,False,10.2000,False,6.8000,False,13.7000,False,54.3000,False,131.2000,False,111.8000,False,74.0000,False,56.0000,False,66.8254
+308,Greenwich Village - SoHo,Manhattan,2014,25.3651,False,9.8745,False,12.1000,False,8.8000,False,12.4000,False,53.7000,False,40.7000,False,69.7000,False,22.0000,False,26.0000,False,74.6349
+309,Union Square - Lower East Side,Manhattan,2014,16.9605,False,20.8972,False,18.8000,False,16.4000,False,29.5000,False,70.9000,False,249.0000,False,320.7000,False,401.0000,False,267.0000,False,83.0395
+310,Lower Manhattan,Manhattan,2014,21.8424,False,11.1593,False,12.7000,False,9.4000,False,13.7000,False,55.0000,False,166.4000,False,70.7000,False,70.0000,False,26.0000,False,78.1576
+401,Long Island City - Astoria,Queens,2014,17.5457,False,16.6870,False,18.6000,False,14.9000,False,23.9000,False,65.1000,False,130.1000,False,99.1000,False,285.0000,False,114.0000,False,82.4543
+402,West Queens,Queens,2014,31.2217,False,19.2429,False,12.7000,False,19.6000,False,26.0000,False,63.8000,False,125.9000,False,154.2000,False,821.0000,False,547.0000,False,68.7783
+403,Flushing - Clearview,Queens,2014,49.2154,False,15.1499,False,11.2000,False,7.4000,False,22.2000,True,63.4000,True,81.3000,False,114.5000,False,249.0000,False,164.0000,False,50.7846
+404,Bayside - Little Neck,Queens,2014,69.7058,False,8.1579,False,9.9000,False,3.3000,False,5.3000,True,49.1000,True,35.4000,False,40.0000,False,45.0000,False,18.0000,False,30.2942
+405,Ridgewood - Forest Hills,Queens,2014,41.1091,False,13.1026,False,11.4000,False,11.8000,False,17.6000,False,56.5000,True,100.6000,False,152.1000,False,327.0000,False,243.0000,False,58.8909
+406,Fresh Meadows,Queens,2014,50.3136,False,14.9234,False,12.3000,False,8.9000,False,18.6000,True,56.8000,True,105.3000,False,127.3000,False,152.0000,False,90.0000,False,49.6864
+407,Southwest Queens,Queens,2014,55.1716,False,14.3147,False,8.1000,True,14.9000,False,12.1000,True,55.3000,True,141.4000,False,267.4000,False,666.0000,False,477.0000,False,44.8284
+408,Jamaica,Queens,2014,48.2029,False,15.9734,False,11.0000,True,15.6000,False,19.5000,True,61.0000,True,182.6000,False,397.7000,False,888.0000,False,762.0000,False,51.7971
+409,Southeast Queens,Queens,2014,75.4184,False,7.6179,False,8.4000,False,8.0000,False,9.2000,True,54.1000,True,106.9000,False,236.3000,False,332.0000,False,262.0000,False,24.5816
+410,Rockaways,Queens,2014,37.3965,False,20.1878,False,15.4000,False,15.7000,False,20.3000,False,66.5000,True,158.2000,False,183.6000,False,344.0000,False,174.0000,False,62.6035
+501,Port Richmond,Staten Island,2014,59.6525,False,23.5168,False,14.4000,False,9.6000,False,9.4000,False,57.5000,False,228.5000,False,259.8000,False,304.0000,False,137.0000,False,40.3475
+502,Stapleton - St. George,Staten Island,2014,54.4624,False,17.2952,False,10.8000,True,7.9000,True,7.6000,True,51.3000,True,157.7000,False,201.8000,False,314.0000,False,152.0000,False,45.5376
+503,Willowbrook,Staten Island,2014,73.3081,False,7.8853,False,7.2000,True,6.2000,True,5.7000,True,45.1000,True,54.5000,False,80.7000,False,71.0000,False,38.0000,False,26.6919
+504,South Beach - Tottenville,Staten Island,2014,78.7773,False,7.3899,False,5.7000,True,0.7000,True,0.6000,True,28.5000,True,48.0000,False,66.0000,False,150.0000,False,66.0000,False,21.2227
+101,Kingsbridge - Riverdale,Bronx,2017,36.2585,False,15.1863,False,18.6000,False,24.1000,False,33.6000,False,75.5000,True,132.6000,False,193.5000,False,165.0000,False,126.0000,False,63.7415
+102,Northeast Bronx,Bronx,2017,43.5540,False,14.8694,False,14.4000,False,26.8000,False,28.9000,False,67.3000,True,238.1000,False,386.7000,False,807.0000,False,494.0000,False,56.4460
+103,Fordham - Bronx Pk,Bronx,2017,9.0036,False,32.5604,False,23.0000,False,31.5000,False,41.5000,False,76.3000,True,324.7000,False,435.9000,False,1619.0000,False,942.0000,False,90.9964
+104,Pelham - Throgs Neck,Bronx,2017,29.7654,False,22.8396,False,15.4000,False,21.9000,False,36.8000,False,68.6000,True,224.6000,False,338.3000,False,1169.0000,False,713.0000,False,70.2346
+105,Crotona - Tremont,Bronx,2017,6.5817,False,39.3054,False,28.5000,False,42.4000,False,47.6000,False,82.7000,True,352.1000,False,499.7000,False,1575.0000,False,924.0000,False,93.4183
+106,High Bridge - Morrisania,Bronx,2017,6.8557,False,38.6712,False,22.5000,False,41.6000,False,43.0000,False,78.1000,False,387.8000,False,608.0000,False,1700.0000,False,1096.0000,False,93.1443
+107,Hunts Point - Mott Haven,Bronx,2017,7.7581,False,41.3731,False,24.6000,False,39.4000,False,45.1000,False,75.7000,False,425.5000,False,681.1000,False,1236.0000,False,805.0000,False,92.2419
+201,Greenpoint,Brooklyn,2017,17.3266,False,22.7931,False,13.6000,False,14.9000,False,19.6000,False,57.6000,True,55.2000,False,61.7000,False,116.0000,False,77.0000,False,82.6734
+202,Downtown - Heights - Slope,Brooklyn,2017,33.8695,False,15.0238,False,15.9000,False,15.7000,False,20.7000,False,62.9000,True,115.7000,False,110.5000,False,338.0000,False,231.0000,False,66.1305
+203,Bedford Stuyvesant - Crown Heights,Brooklyn,2017,20.3604,False,25.9243,False,23.6000,False,32.5000,False,36.5000,False,75.3000,True,307.5000,False,358.8000,False,1578.0000,False,840.0000,False,79.6396
+204,East New York,Brooklyn,2017,25.1242,False,28.5593,False,18.3000,False,26.2000,False,34.0000,False,72.1000,False,301.3000,False,408.8000,False,1130.0000,False,591.0000,False,74.8758
+205,Sunset Park,Brooklyn,2017,25.4431,False,29.9671,False,10.2000,False,13.3000,False,31.4000,False,64.1000,False,85.8000,False,82.9000,False,161.0000,False,89.0000,False,74.5569
+206,Borough Park,Brooklyn,2017,31.9307,False,26.7097,False,10.0000,False,14.3000,False,24.2000,False,55.3000,False,27.4000,False,39.7000,False,184.0000,False,140.0000,False,68.0693
+207,East Flatbush - Flatbush,Brooklyn,2017,27.0314,False,17.0268,False,16.4000,False,28.9000,False,32.9000,False,67.9000,False,199.7000,False,225.4000,False,904.0000,False,436.0000,False,72.9686
+208,Canarsie - Flatlands,Brooklyn,2017,53.0015,False,12.2043,False,9.8000,False,23.3000,False,26.3000,False,62.8000,False,137.7000,False,229.4000,False,466.0000,False,282.0000,False,46.9985
+209,Bensonhurst - Bay Ridge,Brooklyn,2017,39.6953,False,14.9010,False,8.0000,False,8.7000,False,19.4000,False,51.4000,False,27.6000,False,34.0000,False,83.0000,False,50.0000,False,60.3047
+210,Coney Island - Sheepshead Bay,Brooklyn,2017,39.3793,False,19.3089,False,7.9000,False,8.0000,False,18.2000,False,54.6000,False,72.9000,False,87.0000,False,315.0000,False,169.0000,False,60.6207
+211,Williamsburg - Bushwick,Brooklyn,2017,14.7051,False,30.5303,False,16.9000,False,31.9000,False,31.1000,False,70.5000,False,262.6000,False,319.6000,False,1018.0000,False,550.0000,False,85.2949
+301,Washington Heights,Manhattan,2017,9.8050,False,23.4956,False,23.7000,False,29.3000,False,34.7000,False,72.6000,False,170.3000,False,252.5000,False,582.0000,False,371.0000,False,90.1950
+302,Central Harlem - Morningside Heights,Manhattan,2017,13.3853,False,28.4980,False,20.8000,False,20.5000,False,28.4000,False,68.6000,False,436.7000,False,531.7000,False,1107.0000,False,576.0000,False,86.6147
+303,East Harlem,Manhattan,2017,6.9852,False,34.3108,False,17.6000,False,18.3000,False,30.0000,False,70.4000,False,482.2000,False,550.6000,False,819.0000,False,370.0000,False,93.0148
+304,Upper West Side,Manhattan,2017,35.2748,False,11.2190,False,14.9000,False,15.4000,False,17.5000,False,52.9000,False,118.3000,False,155.3000,False,252.0000,False,184.0000,False,64.7252
+305,Upper East Side,Manhattan,2017,36.1632,False,6.2023,False,8.4000,False,6.7000,False,10.3000,False,46.1000,False,27.0000,False,63.9000,False,57.0000,False,74.0000,False,63.8368
+306,Chelsea - Clinton,Manhattan,2017,23.9258,False,13.1470,False,8.0000,False,11.3000,False,11.7000,False,33.5000,False,139.2000,False,129.6000,False,114.0000,False,72.0000,False,76.0742
+307,Gramercy Park - Murray Hill,Manhattan,2017,36.0293,False,8.8056,False,6.9000,False,7.4000,False,10.1000,False,39.3000,False,90.3000,False,100.2000,False,57.0000,False,49.0000,False,63.9707
+308,Greenwich Village - SoHo,Manhattan,2017,26.6794,False,9.7441,False,12.1000,False,10.9000,False,10.7000,False,47.6000,False,20.1000,False,44.1000,False,12.0000,False,16.0000,False,73.3206
+309,Union Square - Lower East Side,Manhattan,2017,17.0674,False,21.3454,False,17.5000,False,20.9000,False,28.8000,False,65.9000,False,212.4000,False,273.1000,False,333.0000,False,191.0000,False,82.9326
+310,Lower Manhattan,Manhattan,2017,24.7888,False,10.0941,False,12.6000,False,11.7000,False,12.0000,False,49.1000,False,81.0000,False,84.9000,False,38.0000,False,35.0000,False,75.2112
+401,Long Island City - Astoria,Queens,2017,17.9845,False,14.6061,False,12.9000,False,11.5000,False,17.2000,False,57.4000,True,122.1000,False,108.7000,False,259.0000,False,121.0000,False,82.0155
+402,West Queens,Queens,2017,33.2308,False,16.0753,False,9.7000,True,23.3000,False,35.0000,False,60.8000,True,146.3000,False,197.3000,False,949.0000,False,638.0000,False,66.7692
+403,Flushing - Clearview,Queens,2017,48.7470,False,15.8553,False,6.8000,False,8.5000,True,19.9000,False,55.6000,True,67.4000,False,107.2000,False,204.0000,False,159.0000,False,51.2530
+404,Bayside - Little Neck,Queens,2017,70.2737,False,8.5980,False,7.2000,False,4.3000,True,7.5000,False,40.2000,True,21.3000,False,52.7000,False,27.0000,False,26.0000,False,29.7263
+405,Ridgewood - Forest Hills,Queens,2017,42.7873,False,11.2021,False,4.8000,True,9.6000,False,11.0000,False,37.0000,True,71.6000,False,97.3000,False,256.0000,False,172.0000,False,57.2127
+406,Fresh Meadows,Queens,2017,50.6914,False,13.3028,False,8.3000,False,11.4000,True,21.5000,False,49.7000,True,96.8000,False,111.1000,False,144.0000,False,85.0000,False,49.3086
+407,Southwest Queens,Queens,2017,55.5824,False,13.5201,False,7.8000,False,12.0000,True,12.8000,False,46.2000,True,100.2000,False,166.0000,False,472.0000,False,320.0000,False,44.4176
+408,Jamaica,Queens,2017,48.2627,False,13.4598,False,9.7000,False,20.5000,True,20.1000,False,66.1000,True,175.7000,False,236.2000,False,860.0000,False,490.0000,False,51.7373
+409,Southeast Queens,Queens,2017,75.4700,False,6.9256,False,8.7000,False,14.5000,True,9.0000,False,49.6000,True,87.4000,False,148.1000,False,276.0000,False,177.0000,False,24.5300
+410,Rockaways,Queens,2017,37.1176,False,19.4786,False,16.5000,False,17.4000,False,24.9000,False,71.5000,False,135.0000,False,160.0000,False,325.0000,False,169.0000,False,62.8824
+501,Port Richmond,Staten Island,2017,59.3240,False,22.1325,False,6.7000,False,13.8000,False,11.5000,False,46.9000,True,147.8000,False,242.9000,False,209.0000,False,123.0000,False,40.6760
+502,Stapleton - St. George,Staten Island,2017,55.1092,False,18.6667,False,5.5000,True,9.9000,True,8.5000,True,38.0000,True,124.4000,False,163.2000,False,245.0000,False,120.0000,False,44.8908
+503,Willowbrook,Staten Island,2017,73.8078,False,9.5701,False,4.3000,True,6.0000,True,5.5000,True,28.9000,True,39.7000,False,46.3000,False,55.0000,False,24.0000,False,26.1922
+504,South Beach - Tottenville,Staten Island,2017,80.0541,False,7.6525,False,3.5000,True,2.8000,True,0.5000,True,28.1000,True,34.0000,False,61.8000,False,109.0000,False,68.0000,False,19.9459
